@@ -1,5 +1,7 @@
 # Operations Control Tower and Escalation Matrix
 
+![Who owns the delayed order? Assign an escalation owner based on how many hours the order is delayed. order id: B   ·   owner: operations lead](assets/project-illustration.jpg)
+
 **Portfolio project #13**  
 **Target roles:** Operations  
 **Suggested stack:** Python, Excel, Power BI
