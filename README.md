@@ -1,13 +1,24 @@
-# Operations Control Tower and Escalation Matrix
+# Order Delay Escalation Matrix
 
-![Who owns the delayed order? Assign an escalation owner based on how many hours the order is delayed. order id: B   ·   owner: operations lead](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #13**  
-**Target roles:** Operations  
-**Suggested stack:** Python, Excel, Power BI
+## Problem and solution
+Routes delayed orders to escalation owners using configurable, inclusive delay thresholds. JSON configuration overrides the synthetic default matrix.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+```mermaid
+flowchart LR
+ A[Input] --> B[Validation]
+ B --> C[Decision logic]
+ C --> D[Result]
+```
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+## Quick start
+Python 3.11+; no third-party dependencies.
+
+```bash
+python escalation.py 6
+python -m unittest discover -s tests
+```
+
+## Limitations and next steps
+This is a local decision helper, not a live order control tower. Excel reports and SLA integrations remain future additions.
